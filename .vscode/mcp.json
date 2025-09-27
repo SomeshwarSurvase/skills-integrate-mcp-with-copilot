@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/"
+    },
+    "wheather": {
+      "type": "http",
+      "url": "https://wheatherapi.com/api/"
+    }   
+  }
+}
